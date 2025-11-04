@@ -3,8 +3,8 @@ import requests
 import cohere
 
 # Replace with your real API keys
-COHERE_API_KEY = "I8WmNDcx4a8te4XoIq7vlWKgUTd6HNrOclQy8HE4"
-OPENWEATHER_API_KEY = "a296b4b91f5633a6f5d182fa459cd4f9"
+COHERE_API_KEY = "***"
+OPENWEATHER_API_KEY = "***"
 
 def get_weather_emoji(description):
     description = description.lower()
@@ -100,4 +100,5 @@ gr.Interface(
     description="Enter a country name to get live climate data and eco-solutions!",
     theme="default",
     css=custom_css
+
 ).launch(share=True)
